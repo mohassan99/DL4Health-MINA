@@ -2,7 +2,7 @@
 
 PyTorch implementation of the MINA architecture (Multilevel Knowledge-Guided Attention) for ECG signal classification. Binary classification of atrial fibrillation (AF) vs. normal sinus rhythm on Physionet 2017 Challenge data.
 
-**[View Notebook](HW4_MINA_1.ipynb)** · Part of [DL4Health](https://github.com/mohassan99/DL4Health) · CS 598, UIUC MCS-DS
+Part of the [DL4Health](https://github.com/mohassan99/DL4Health) project series.
 
 ---
 
@@ -29,7 +29,7 @@ MINA processes raw ECG waveforms using a hierarchical architecture that mirrors 
 **Knowledge-guided attention mechanism** — implemented as a general `KnowledgeAttn` module reused at all three levels: concatenates input features with precomputed domain knowledge, passes through linear → tanh → linear → softmax, then computes weighted sum. Domain knowledge (clinical features from signal processing) guides where the model attends.
 
 ### Training
-Adam optimizer, CrossEntropyLoss, evaluated on AUROC and F1. Required: AUROC > 0.8, F1 > 0.7.
+Adam optimizer, CrossEntropyLoss, evaluated on AUROC and F1.
 
 ---
 
@@ -41,6 +41,3 @@ MINA's architecture pattern — CNN for local feature extraction, LSTM for tempo
 
 ## Skills demonstrated
 `PyTorch` · `CNN (1D Convolutional)` · `Bi-LSTM` · `Attention Mechanisms` · `Knowledge-Guided Attention` · `ECG Signal Processing` · `Time Series Classification` · `Feature Engineering` · `Model Validation` · `AUROC / F1` · `Physionet`
-
-## Course
-CS 598 — Deep Learning for Healthcare · University of Illinois Urbana-Champaign · MCS-DS (School of Engineering)
