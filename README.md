@@ -2,7 +2,7 @@
 
 PyTorch implementation of the MINA architecture (Multilevel Knowledge-Guided Attention) for ECG signal classification. Binary classification of atrial fibrillation (AF) vs. normal sinus rhythm on Physionet 2017 Challenge data.
 
-Part of the [DL4Health](https://github.com/mohassan99/DL4Health) project series.
+**[View Notebook](mina-ecg-arrhythmia-classification.ipynb)**
 
 ---
 
